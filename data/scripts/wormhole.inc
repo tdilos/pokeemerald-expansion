@@ -91,25 +91,44 @@ UltraWormhole_EventScript_PetalburgWoods::
 	release
 	end
 
-
-
-
-
 UltraWormhole_EventScript_XGreenhouse::
+	lock
+	msgbox UltraWormhole_Text_StepInside, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, UltraWormhole_EventScript_Skip
+	warpsilent MAP_LUSH_UNDERSPIRE_LEAFY_LEVEL, 14, 15
+	waitstate
+	release
 	end
+
+UltraWormhole_EventScript_DewfordMeadow::
+	lock
+	msgbox UltraWormhole_Text_StepInside, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, UltraWormhole_EventScript_Skip
+	warpsilent MAP_DEWFORD_MEADOW, 6, 4
+	waitstate
+	release
+	end
+
+
 
 UltraWormhole_EventScript_XStarfield::
 UltraWormhole_EventScript_XSlough::
 UltraWormhole_EventScript_XWaste::
 UltraWormhole_EventScript_XLabyrinth::
+
 UltraWormhole_EventScript_XMindscape::
 UltraWormhole_EventScript_XCaldera::
 UltraWormhole_EventScript_XJungle::
 UltraWormhole_EventScript_XCloud::
+
 UltraWormhole_EventScript_XTundra::
 UltraWormhole_EventScript_XMere::
 UltraWormhole_EventScript_XRuin::
 UltraWormhole_EventScript_XSynestia::
+	lock
+	msgbox UltraWormhole_Text_StepInside, MSGBOX_YESNO
+	goto UltraWormhole_EventScript_Skip
+	release
 	end
 
 UltraWormhole_EventScript_Skip::

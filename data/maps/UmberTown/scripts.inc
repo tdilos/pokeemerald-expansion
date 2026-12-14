@@ -689,6 +689,8 @@ UmberTown_EventScript_GiveStuff2::
 	givemon SPECIES_JIRACHI, 50
 	givemon SPECIES_SYLVEON, 75
 	givemon SPECIES_SNORLAX, 100
+
+	clearflag FLAG_HIDE_TIER_2_WORLDS
 	
 	@setwildbattle SPECIES_TEROPHAGE, 144
 	@special BattleSetup_StartLegendaryBattle

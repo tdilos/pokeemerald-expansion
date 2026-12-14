@@ -80,7 +80,7 @@
       "y": 11,
       "elevation": 0,
       "dest_map": "MAP_LUSH_UNDERSPIRE_LEAFY_LEVEL",
-      "dest_warp_id": "1"
+      "dest_warp_id": "4"
     },
     {
       "x": 27,
@@ -94,7 +94,7 @@
       "y": 11,
       "elevation": 0,
       "dest_map": "MAP_LUSH_UNDERSPIRE_LEAFY_LEVEL",
-      "dest_warp_id": "2"
+      "dest_warp_id": "5"
     },
     {
       "x": 39,
@@ -108,7 +108,7 @@
       "y": 11,
       "elevation": 0,
       "dest_map": "MAP_LUSH_UNDERSPIRE_LEAFY_LEVEL",
-      "dest_warp_id": "3"
+      "dest_warp_id": "6"
     },
     {
       "x": 40,

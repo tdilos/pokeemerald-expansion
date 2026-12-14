@@ -29,7 +29,7 @@ SlateportCity_EventScript_ChangeMusic:
 
 SlateportCity_EventScript_MoveLookerToShipyard:
 	removeobject LOCALID_LOOKER_SLATEPORT_CITY
-	setvar OBJ_EVENT_GFX_VAR_0, OBJ_EVENT_GFX_LOOKER
+	@setvar OBJ_EVENT_GFX_VAR_0, OBJ_EVENT_GFX_LOOKER
 	setobjectxyperm LOCALID_LOOKER_SLATEPORT_CITY, 26, 39
 	setobjectmovementtype LOCALID_LOOKER_SLATEPORT_CITY, MOVEMENT_TYPE_FACE_DOWN
 	clearflag FLAG_HIDE_LOOKER

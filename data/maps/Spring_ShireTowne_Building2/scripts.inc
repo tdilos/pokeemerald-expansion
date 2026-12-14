@@ -20,3 +20,4 @@ ShireTowne_Building2_ArmorShop:
 	release
 	end
 
+

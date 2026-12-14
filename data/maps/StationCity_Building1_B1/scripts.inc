@@ -10,6 +10,8 @@ StationCity_Building1_B1_OnFrame:
 
 	@ State descriptions for VAR_X_COSMOPOLIS_STATE
 	@ 0: First entering with Looker
+	@ 1: Before encountering Mewtwo + Genesect
+
 	@ 1: While exploring Tier 1 worlds
 	@ 2: Tier 2, before finding Tew
 	@ 3: Tier 2, after finding Tew
@@ -63,10 +65,15 @@ StationCity_Building1_B1_EventScript_BettermanIntro::
 StationCity_Building1_B1_Text_BettermanJustAsWeFeared:
 	.string "BETTERMAN: I see.\n"
 	.string "So it's just as we feared.\p"
+
 	@.string "A small remnant of TEAM GENESIS really did\n"
 	@.string "escape into ULTRA SPACE that day.\p"
 	@.string "Including my renegade son.\n"
 	@.string "The one you know as RAYNER.$"
+
+	.string "In many ways, he's the ghost of that\n"
+	.string "project that still haunts us.\p"
+
 	.string "TEAM GENESIS used the device from AB LABS\n"
 	.string "to probe ULTRA SPACE again.\p"
 	.string "And this time they may have attracted\n"
@@ -96,7 +103,18 @@ StationCity_Building1_B1_Text_BettermanTheSynderlings:
 	.string "$"
 
 
+StationCity_Building1_B1_Text_BettermanRayner:
+	.string "\p"
+	.string "Including my renegade son.\n"
+	.string "The one you know as RAYNER.$"
 
+StationCity_Building1_B1_Text_BettermanRayner2:
+	.string "In many ways, he's the ghost of that\n"
+	.string "project that still haunts us.\p"
+	.string "I fear he may have joined forces\n"
+	.string "with these SYNDERLINGS.\p"
+	.string "As if we didn't have enough enemies\n"
+	.string "to worry about now...$"
 
 
 

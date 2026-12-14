@@ -381,3 +381,4 @@
 .include "sound/voicegroups/voicegroupInst65.inc"
 
 .include "sound/voicegroups/voicegroupCustom1.inc"
+.include "sound/voicegroups/voicegroupCustom2.inc"

@@ -518,29 +518,28 @@
 #define MUS_PL_B_FACTORY            584 // Battle Factory
 #define MUS_PL_LOOKER               585 // Looker
 #define MUS_PL_VS_GIRATINA          586 // Battle! (Giratina)
-#define MUS_BW_DRAGONSPIRAL_TOWER   587 // Dragonspiral Tower
-#define MUS_BW_DREAMYARD            588 // The Dreamyard
-#define MUS_BW_ICIRRUS              589 // Icirrus City
-#define MUS_BW_LOSTLORN_FOREST      590 // Lostlorn Forest
-#define MUS_BW_N_CASTLE_BRIDGE      591 // Embracing One's Duty
-#define MUS_BW_OPELUCID_BLACK       592 // Opelucid City (Pokémon Black)
-#define MUS_BW_OPELUCID_WHITE       593 // Opelucid City (Pokémon White)
-#define MUS_BW_RELIC_CASTLE         594 // Relic Castle
-#define MUS_BW_ROUTE2_SPRING        595 // Route 2 (Spring)
-#define MUS_BW_ROUTE6_AUTUMN        596 // Route 6 (Autumn)
-#define MUS_BW_ROUTE10              597 // Route 10
-#define MUS_BW_ROUTE12_SPRING       598 // Route 12 (Spring)
-#define MUS_BW_UNDELLA_WINTER       599 // Undella Town (Winter)
-#define MUS_BW_UNDERWATER           600 // Abyssal Ruins
-#define MUS_BW_VS_N_FINAL           601 // Decisive Battle! (N)
-#define MUS_B2_HIDDEN_GROTTO        602 // Hidden Grottos
-#define MUS_B2_LENTIMAS             603 // Lentimas Town
-#define MUS_B2_ROAD_TO_REVERSAL_MOUNTAIN 604 // Reversal Mountain exterior
+#define MUS_BW_COLD_STORAGE         587 // Cold Storage
+#define MUS_BW_DRAGONSPIRAL_TOWER   588 // Dragonspiral Tower
+#define MUS_BW_DREAMYARD            589 // The Dreamyard
+#define MUS_BW_ICIRRUS              590 // Icirrus City
+#define MUS_BW_LOSTLORN_FOREST      591 // Lostlorn Forest
+#define MUS_BW_N_CASTLE_BRIDGE      592 // Embracing One's Duty
+#define MUS_BW_OPELUCID_BLACK       593 // Opelucid City (Pokémon Black)
+#define MUS_BW_OPELUCID_WHITE       594 // Opelucid City (Pokémon White)
+#define MUS_BW_RELIC_CASTLE         595 // Relic Castle
+#define MUS_BW_ROUTE2_SPRING        596 // Route 2 (Spring)
+#define MUS_BW_ROUTE6_AUTUMN        597 // Route 6 (Autumn)
+#define MUS_BW_ROUTE10              598 // Route 10
+#define MUS_BW_ROUTE12_SPRING       599 // Route 12 (Spring)
+#define MUS_BW_UNDELLA_WINTER       600 // Undella Town (Winter)
+#define MUS_BW_UNDERWATER           601 // Abyssal Ruins
+#define MUS_BW_VS_N_FINAL           602 // Decisive Battle! (N)
+#define MUS_B2_HIDDEN_GROTTO        603 // Hidden Grottos
+#define MUS_B2_LENTIMAS             604 // Lentimas Town
+#define MUS_B2_ROAD_TO_REVERSAL_MOUNTAIN 605 // Reversal Mountain exterior
 
-#define MUS_XTRA_CASCADE_CAPERS     605 // DKC3 
-
-#define MUS_PLACEHOLDER_18          606
-#define MUS_PLACEHOLDER_17          607
+#define MUS_XTRA_CASCADE_CAPERS     606 // DKC3 
+#define MUS_XTRA_KALOS_POWER_PLANT  607 // Pokémon XY
 
 #define MUS_PLACEHOLDER_16          608
 #define MUS_PLACEHOLDER_15          609

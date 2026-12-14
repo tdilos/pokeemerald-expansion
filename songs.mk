@@ -725,6 +725,9 @@ $(MID_SUBDIR)/mus_pl_vs_giratina.s: %.s: %.mid
 
 
 
+$(MID_SUBDIR)/mus_bw_cold_storage.s: %.s: %.mid
+	$(MID) $< $@ -E -R0 -G274 -V057
+	
 $(MID_SUBDIR)/mus_bw_dragonspiral_tower.s: %.s: %.mid
 	$(MID) $< $@ -E -R0 -G274 -V089
 	
@@ -782,6 +785,9 @@ $(MID_SUBDIR)/mus_b2_road_to_reversal_mountain.s: %.s: %.mid
 	
 $(MID_SUBDIR)/mus_xtra_cascade_capers.s: %.s: %.mid
 	$(MID) $< $@ -E -R0 -G_custom1 -V100
+	
+$(MID_SUBDIR)/mus_xtra_kalos_power_plant.s: %.s: %.mid
+	$(MID) $< $@ -E -R0 -G_custom2 -V100
 	
 	
 	

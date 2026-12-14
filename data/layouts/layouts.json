@@ -125,7 +125,7 @@
     {
       "id": "LAYOUT_DEWFORD_TOWN",
       "name": "DewfordTown_Layout",
-      "width": 20,
+      "width": 24,
       "height": 20,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Dewford",
@@ -11894,8 +11894,8 @@
     {
       "id": "LAYOUT_DEWFORD_MEADOW",
       "name": "DewfordMeadow_Layout",
-      "width": 20,
-      "height": 20,
+      "width": 30,
+      "height": 30,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Dewford",
       "border_filepath": "data/layouts/DewfordMeadow/border.bin",
@@ -12224,8 +12224,8 @@
     {
       "id": "LAYOUT_LUSH_UNDERSPIRE_B3",
       "name": "LushUnderspire_B3_Layout",
-      "width": 55,
-      "height": 38,
+      "width": 24,
+      "height": 30,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_XGreenhouse",
       "border_filepath": "data/layouts/LushUnderspire_B3/border.bin",

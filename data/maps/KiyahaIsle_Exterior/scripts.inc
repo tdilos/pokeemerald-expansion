@@ -9,15 +9,17 @@ KiyahaIsle_EventScript_Nalu::
 	end
 
 KiyahaIsle_Text_NaluIntro:
-	.string "Have you tried fishing in the ocean before?$"
+	.string "Have you tried fishing in\n"
+	.string "the ocean before?$"
 
 KiyahaIsle_Text_NaluDefeated:
 	.string "Uh-oh.$"
 
 KiyahaIsle_Text_NaluPostBattle:
 	.string "My mom always says not to go\n"
-	.string "in the seawater.\p"
-	.string "Otherwise the sea demons will get you.$"
+	.string "in the ocean water.\p"
+	.string "Otherwise the BEAST FROM THE SEA\n"
+	.string "will get you.$"
 
 KiyahaIsle_EventScript_Nanea::
 	trainerbattle_single TRAINER_NANEA, KiyahaIsle_Text_NaneaIntro, KiyahaIsle_Text_NaneaDefeated

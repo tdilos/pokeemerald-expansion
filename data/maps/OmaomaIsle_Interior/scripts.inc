@@ -24,13 +24,15 @@ OmaomaIsle_EventScript_Hiapo::
 	end
 
 OmaomaIsle_Text_HiapoIntro:
-	.string "$"
+	.string "Who's afraid of the ocean?\n"
+	.string "Not me!$"
 
 OmaomaIsle_Text_HiapoDefeated:
-	.string "$"
+	.string "Alright already!$"
 
 OmaomaIsle_Text_HiapoPostBattle:
-	.string "$"
+	.string "Some kids won't even go near the ocean.\n"
+	.string "Can you believe that?$"
 
 
 OmaomaIsle_EventScript_Keanu::

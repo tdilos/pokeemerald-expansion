@@ -69,10 +69,10 @@ LushUnderspire_ExteriorElevator_EventScript_ChooseFloorFromSecret::
 
 LushUnderspire_ExteriorElevator_EventScript_ChooseFloor::
 	switch VAR_RESULT
-	case 0, LushUnderspire_ExteriorElevator_EventScript_TopFloor
-	case 1, LushUnderspire_ExteriorElevator_EventScript_MiddleFloor
-	case 2, LushUnderspire_ExteriorElevator_EventScript_BottomFloor
-	case 3, LushUnderspire_ExteriorElevator_EventScript_SecretFloor
+	case 0, LushUnderspire_ExteriorElevator_EventScript_LevelB
+	case 1, LushUnderspire_ExteriorElevator_EventScript_LevelL
+	case 2, LushUnderspire_ExteriorElevator_EventScript_LevelS
+	case 3, LushUnderspire_ExteriorElevator_EventScript_LevelU
 	case 4, LushUnderspire_ExteriorElevator_EventScript_ExitFloorSelect
 	case MULTI_B_PRESSED, LushUnderspire_ExteriorElevator_EventScript_ExitFloorSelect
 	end
@@ -83,7 +83,7 @@ LushUnderspire_ExteriorElevator_EventScript_AccessDenied::
 	goto LushUnderspire_ExteriorElevator_EventScript_ReselectFloor
 	end
 
-LushUnderspire_ExteriorElevator_EventScript_TopFloor::
+LushUnderspire_ExteriorElevator_EventScript_LevelB::
 	goto_if_lt VAR_X_GREENHOUSE_STATE, 2, LushUnderspire_ExteriorElevator_EventScript_AccessDenied
 	setvar VAR_0x8006, DEPT_STORE_FLOORNUM_1F
 	setdynamicwarp MAP_LUSH_UNDERSPIRE_BRIGHT_LEVEL, 32, 5
@@ -93,7 +93,7 @@ LushUnderspire_ExteriorElevator_EventScript_TopFloor::
 	goto LushUnderspire_ExteriorElevator_EventScript_ExitFloorSelect
 	end
 
-LushUnderspire_ExteriorElevator_EventScript_MiddleFloor::
+LushUnderspire_ExteriorElevator_EventScript_LevelL::
 	setvar VAR_0x8006, DEPT_STORE_FLOORNUM_2F
 	setdynamicwarp MAP_LUSH_UNDERSPIRE_LEAFY_LEVEL, 32, 5
 	goto_if_eq VAR_DEPT_STORE_FLOOR, DEPT_STORE_FLOORNUM_2F, LushUnderspire_ExteriorElevator_EventScript_ExitFloorSelect
@@ -102,7 +102,7 @@ LushUnderspire_ExteriorElevator_EventScript_MiddleFloor::
 	goto LushUnderspire_ExteriorElevator_EventScript_ExitFloorSelect
 	end
 
-LushUnderspire_ExteriorElevator_EventScript_BottomFloor::
+LushUnderspire_ExteriorElevator_EventScript_LevelS::
 	goto_if_lt VAR_X_GREENHOUSE_STATE, 1, LushUnderspire_ExteriorElevator_EventScript_AccessDenied
 	setvar VAR_0x8006, DEPT_STORE_FLOORNUM_3F
 	setdynamicwarp MAP_LUSH_UNDERSPIRE_WET_LEVEL, 32, 5
@@ -112,7 +112,7 @@ LushUnderspire_ExteriorElevator_EventScript_BottomFloor::
 	goto LushUnderspire_ExteriorElevator_EventScript_ExitFloorSelect
 	end
 
-LushUnderspire_ExteriorElevator_EventScript_SecretFloor::
+LushUnderspire_ExteriorElevator_EventScript_LevelU::
 	goto_if_lt VAR_X_GREENHOUSE_STATE, 3, LushUnderspire_ExteriorElevator_EventScript_AccessDenied
 	setvar VAR_0x8006, DEPT_STORE_FLOORNUM_4F
 	setdynamicwarp MAP_LUSH_UNDERSPIRE_DARK_LEVEL, 32, 5

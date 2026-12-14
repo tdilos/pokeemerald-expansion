@@ -2197,10 +2197,18 @@ u16 GetLevelFromKarma(u16 karma)
 
 u16 GetBattleCountForKarmaBattle()
 {
+	u16 battleCount;
 	u16 karma = GetKarma();
 	
-	//return (1500 / karma);
-	return (800 / karma);
+	//battleCount = (1500 / karma);
+	battleCount = (800 / karma);
+	
+	if (battleCount > 20)
+		battleCount = 20;
+	if (battleCount < 1)
+		battleCount = 1;
+	
+	return battleCount;
 }
 
 u32 GetDynamicOvermindTrainerLevel()

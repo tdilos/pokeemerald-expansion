@@ -15,7 +15,10 @@ FourfoldForest_SE_Text_DrogoDefeated:
 	.string "$"
 
 FourfoldForest_SE_Text_DrogoPostBattle:
-	.string "$"
+	.string "Rob? That's a naughty word.\n"
+	.string "We never rob.\p"
+	.string "We just borrow a bit from those\n"
+	.string "who can afford it.$"
 
 
 FourfoldForest_SE_EventScript_Barnaby::

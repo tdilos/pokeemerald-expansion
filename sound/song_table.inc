@@ -593,6 +593,7 @@ gSongTable::
 	song mus_pl_b_factory, MUSIC_PLAYER_BGM, 0
 	song mus_pl_looker, MUSIC_PLAYER_BGM, 0
 	song mus_pl_vs_giratina, MUSIC_PLAYER_BGM, 0
+	song mus_bw_cold_storage, MUSIC_PLAYER_BGM, 0
 	song mus_bw_dragonspiral_tower, MUSIC_PLAYER_BGM, 0
 	song mus_bw_dreamyard, MUSIC_PLAYER_BGM, 0
 	song mus_bw_icirrus, MUSIC_PLAYER_BGM, 0
@@ -612,6 +613,7 @@ gSongTable::
 	song mus_b2_lentimas, MUSIC_PLAYER_BGM, 0
 	song mus_b2_road_to_reversal_mountain, MUSIC_PLAYER_BGM, 0
 	song mus_xtra_cascade_capers, MUSIC_PLAYER_BGM, 0
+	song mus_xtra_kalos_power_plant, MUSIC_PLAYER_BGM, 0
 	song ph_trap_blend, MUSIC_PLAYER_SE2, 2
 	song ph_trap_held, MUSIC_PLAYER_SE2, 2
 	song ph_trap_solo, MUSIC_PLAYER_SE2, 2

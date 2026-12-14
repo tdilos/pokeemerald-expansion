@@ -67,6 +67,8 @@ static const u32 sTitleScreenRayquazaTilemap[] = INCGFX_U32("graphics/title_scre
 static const u32 sTitleScreenLogoShineGfx[] = INCGFX_U32("graphics/title_screen/logo_shine.png", ".4bpp.smol");
 static const u32 sTitleScreenCloudsGfx[] = INCGFX_U32("graphics/title_screen/clouds.png", ".4bpp.smol");
 
+static const u32 sTitleScreenUltraSpaceGfx[] = INCGFX_U32("graphics/title_screen/ultra_space.png", ".4bpp.smol");
+static const u32 sTitleScreenUltraSpaceTilemap[] = INCGFX_U32("graphics/title_screen/ultra_space.bin", ".smolTM");
 
 
 // Used to blend "Emerald Version" as it passes over over the Pokémon banner.
@@ -600,11 +602,22 @@ void CB2_InitTitleScreen(void)
         DecompressDataWithHeaderVram(gTitleScreenPokemonLogoTilemap, (void *)(BG_SCREEN_ADDR(9)));
         LoadPalette(gTitleScreenBgPalettes, BG_PLTT_ID(0), 15 * PLTT_SIZE_4BPP);
         // bg3
-        DecompressDataWithHeaderVram(sTitleScreenRayquazaGfx, (void *)(BG_CHAR_ADDR(2)));
-        DecompressDataWithHeaderVram(sTitleScreenRayquazaTilemap, (void *)(BG_SCREEN_ADDR(26)));
+		if (FlagGet(FLAG_IS_CHAMPION))
+		{
+			DecompressDataWithHeaderVram(sTitleScreenUltraSpaceGfx, (void *)(BG_CHAR_ADDR(2)));
+			DecompressDataWithHeaderVram(sTitleScreenUltraSpaceTilemap, (void *)(BG_SCREEN_ADDR(26)));
+		}
+		else
+		{
+			DecompressDataWithHeaderVram(sTitleScreenRayquazaGfx, (void *)(BG_CHAR_ADDR(2)));
+			DecompressDataWithHeaderVram(sTitleScreenRayquazaTilemap, (void *)(BG_SCREEN_ADDR(26)));
+		}
         // bg1
-        DecompressDataWithHeaderVram(sTitleScreenCloudsGfx, (void *)(BG_CHAR_ADDR(3)));
-        DecompressDataWithHeaderVram(gTitleScreenCloudsTilemap, (void *)(BG_SCREEN_ADDR(27)));
+		if (!FlagGet(FLAG_IS_CHAMPION)) // Don't show clouds on second title screen
+		{
+			DecompressDataWithHeaderVram(sTitleScreenCloudsGfx, (void *)(BG_CHAR_ADDR(3)));
+			DecompressDataWithHeaderVram(gTitleScreenCloudsTilemap, (void *)(BG_SCREEN_ADDR(27)));
+		}
         ScanlineEffect_Stop();
         ResetTasks();
         ResetSpriteData();

@@ -36,6 +36,7 @@
   ],
   "object_events": [
     {
+      "local_id": "LOCALID_STATION_RING_MEWTWO",
       "graphics_id": "OBJ_EVENT_GFX_MEWTWO",
       "x": 54,
       "y": 15,
@@ -46,9 +47,10 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "NULL",
-      "flag": "0"
+      "flag": "FLAG_HIDE_STATION_RING_MEWTWO_GENESECT"
     },
     {
+      "local_id": "LOCALID_STATION_RING_GENESECT_3",
       "graphics_id": "OBJ_EVENT_GFX_GENESECT_SHINY",
       "x": 54,
       "y": 18,
@@ -59,9 +61,10 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "NULL",
-      "flag": "0"
+      "flag": "FLAG_HIDE_STATION_RING_MEWTWO_GENESECT"
     },
     {
+      "local_id": "LOCALID_STATION_RING_GENESECT_2",
       "graphics_id": "OBJ_EVENT_GFX_GENESECT",
       "x": 53,
       "y": 19,
@@ -72,9 +75,10 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "NULL",
-      "flag": "0"
+      "flag": "FLAG_HIDE_STATION_RING_MEWTWO_GENESECT"
     },
     {
+      "local_id": "LOCALID_STATION_RING_GENESECT_4",
       "graphics_id": "OBJ_EVENT_GFX_GENESECT",
       "x": 55,
       "y": 19,
@@ -85,9 +89,10 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "NULL",
-      "flag": "0"
+      "flag": "FLAG_HIDE_STATION_RING_MEWTWO_GENESECT"
     },
     {
+      "local_id": "LOCALID_STATION_RING_GENESECT_1",
       "graphics_id": "OBJ_EVENT_GFX_GENESECT",
       "x": 52,
       "y": 20,
@@ -98,9 +103,10 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "NULL",
-      "flag": "0"
+      "flag": "FLAG_HIDE_STATION_RING_MEWTWO_GENESECT"
     },
     {
+      "local_id": "LOCALID_STATION_RING_GENESECT_5",
       "graphics_id": "OBJ_EVENT_GFX_GENESECT",
       "x": 56,
       "y": 20,
@@ -111,7 +117,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "NULL",
-      "flag": "0"
+      "flag": "FLAG_HIDE_STATION_RING_MEWTWO_GENESECT"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_BIKER_F",
@@ -119,10 +125,10 @@
       "y": 33,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_WALK_RIGHT_AND_LEFT",
-      "movement_range_x": 15,
+      "movement_range_x": 10,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
+      "trainer_sight_or_berry_tree_id": "4",
       "script": "NULL",
       "flag": "0"
     },
@@ -132,10 +138,10 @@
       "y": 7,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_WALK_LEFT_AND_RIGHT",
-      "movement_range_x": 15,
+      "movement_range_x": 10,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
+      "trainer_sight_or_berry_tree_id": "4",
       "script": "NULL",
       "flag": "0"
     },
@@ -174,8 +180,8 @@
       "y": 6,
       "elevation": 0,
       "var": "VAR_X_COSMOPOLIS_STATE",
-      "var_value": "0",
-      "script": "StationRing_EventScript_MewtwoGenesectEncounter"
+      "var_value": "1",
+      "script": "StationRing_EventScript_MewtwoGenesectEncounter1"
     },
     {
       "type": "trigger",
@@ -183,8 +189,8 @@
       "y": 7,
       "elevation": 0,
       "var": "VAR_X_COSMOPOLIS_STATE",
-      "var_value": "0",
-      "script": "StationRing_EventScript_MewtwoGenesectEncounter"
+      "var_value": "1",
+      "script": "StationRing_EventScript_MewtwoGenesectEncounter1"
     },
     {
       "type": "trigger",
@@ -192,8 +198,8 @@
       "y": 8,
       "elevation": 0,
       "var": "VAR_X_COSMOPOLIS_STATE",
-      "var_value": "0",
-      "script": "StationRing_EventScript_MewtwoGenesectEncounter"
+      "var_value": "1",
+      "script": "StationRing_EventScript_MewtwoGenesectEncounter1"
     },
     {
       "type": "trigger",
@@ -201,8 +207,8 @@
       "y": 26,
       "elevation": 0,
       "var": "VAR_X_COSMOPOLIS_STATE",
-      "var_value": "0",
-      "script": "StationRing_EventScript_MewtwoGenesectEncounter"
+      "var_value": "1",
+      "script": "StationRing_EventScript_MewtwoGenesectEncounter2"
     },
     {
       "type": "trigger",
@@ -210,8 +216,8 @@
       "y": 27,
       "elevation": 0,
       "var": "VAR_X_COSMOPOLIS_STATE",
-      "var_value": "0",
-      "script": "StationRing_EventScript_MewtwoGenesectEncounter"
+      "var_value": "1",
+      "script": "StationRing_EventScript_MewtwoGenesectEncounter2"
     },
     {
       "type": "trigger",
@@ -219,8 +225,8 @@
       "y": 28,
       "elevation": 0,
       "var": "VAR_X_COSMOPOLIS_STATE",
-      "var_value": "0",
-      "script": "StationRing_EventScript_MewtwoGenesectEncounter"
+      "var_value": "1",
+      "script": "StationRing_EventScript_MewtwoGenesectEncounter2"
     },
     {
       "type": "trigger",
@@ -228,8 +234,8 @@
       "y": 46,
       "elevation": 0,
       "var": "VAR_X_COSMOPOLIS_STATE",
-      "var_value": "0",
-      "script": "StationRing_EventScript_MewtwoGenesectEncounter"
+      "var_value": "1",
+      "script": "StationRing_EventScript_MewtwoGenesectEncounter3"
     },
     {
       "type": "trigger",
@@ -237,8 +243,8 @@
       "y": 47,
       "elevation": 0,
       "var": "VAR_X_COSMOPOLIS_STATE",
-      "var_value": "0",
-      "script": "StationRing_EventScript_MewtwoGenesectEncounter"
+      "var_value": "1",
+      "script": "StationRing_EventScript_MewtwoGenesectEncounter3"
     },
     {
       "type": "trigger",
@@ -246,8 +252,8 @@
       "y": 48,
       "elevation": 0,
       "var": "VAR_X_COSMOPOLIS_STATE",
-      "var_value": "0",
-      "script": "StationRing_EventScript_MewtwoGenesectEncounter"
+      "var_value": "1",
+      "script": "StationRing_EventScript_MewtwoGenesectEncounter3"
     },
     {
       "type": "trigger",
@@ -255,8 +261,8 @@
       "y": 12,
       "elevation": 0,
       "var": "VAR_X_COSMOPOLIS_STATE",
-      "var_value": "0",
-      "script": "StationRing_EventScript_MewtwoGenesectEncounter"
+      "var_value": "1",
+      "script": "StationRing_EventScript_MewtwoGenesectEncounter4"
     },
     {
       "type": "trigger",
@@ -264,8 +270,8 @@
       "y": 13,
       "elevation": 0,
       "var": "VAR_X_COSMOPOLIS_STATE",
-      "var_value": "0",
-      "script": "StationRing_EventScript_MewtwoGenesectEncounter"
+      "var_value": "1",
+      "script": "StationRing_EventScript_MewtwoGenesectEncounter4"
     },
     {
       "type": "trigger",
@@ -273,8 +279,8 @@
       "y": 14,
       "elevation": 0,
       "var": "VAR_X_COSMOPOLIS_STATE",
-      "var_value": "0",
-      "script": "StationRing_EventScript_MewtwoGenesectEncounter"
+      "var_value": "1",
+      "script": "StationRing_EventScript_MewtwoGenesectEncounter4"
     },
     {
       "type": "trigger",
@@ -282,8 +288,8 @@
       "y": 32,
       "elevation": 0,
       "var": "VAR_X_COSMOPOLIS_STATE",
-      "var_value": "0",
-      "script": "StationRing_EventScript_MewtwoGenesectEncounter"
+      "var_value": "1",
+      "script": "StationRing_EventScript_MewtwoGenesectEncounter5"
     },
     {
       "type": "trigger",
@@ -291,8 +297,8 @@
       "y": 33,
       "elevation": 0,
       "var": "VAR_X_COSMOPOLIS_STATE",
-      "var_value": "0",
-      "script": "StationRing_EventScript_MewtwoGenesectEncounter"
+      "var_value": "1",
+      "script": "StationRing_EventScript_MewtwoGenesectEncounter5"
     },
     {
       "type": "trigger",
@@ -300,8 +306,8 @@
       "y": 34,
       "elevation": 0,
       "var": "VAR_X_COSMOPOLIS_STATE",
-      "var_value": "0",
-      "script": "StationRing_EventScript_MewtwoGenesectEncounter"
+      "var_value": "1",
+      "script": "StationRing_EventScript_MewtwoGenesectEncounter5"
     },
     {
       "type": "trigger",
@@ -309,8 +315,8 @@
       "y": 52,
       "elevation": 0,
       "var": "VAR_X_COSMOPOLIS_STATE",
-      "var_value": "0",
-      "script": "StationRing_EventScript_MewtwoGenesectEncounter"
+      "var_value": "1",
+      "script": "StationRing_EventScript_MewtwoGenesectEncounter6"
     },
     {
       "type": "trigger",
@@ -318,8 +324,8 @@
       "y": 53,
       "elevation": 0,
       "var": "VAR_X_COSMOPOLIS_STATE",
-      "var_value": "0",
-      "script": "StationRing_EventScript_MewtwoGenesectEncounter"
+      "var_value": "1",
+      "script": "StationRing_EventScript_MewtwoGenesectEncounter6"
     },
     {
       "type": "trigger",
@@ -327,8 +333,8 @@
       "y": 54,
       "elevation": 0,
       "var": "VAR_X_COSMOPOLIS_STATE",
-      "var_value": "0",
-      "script": "StationRing_EventScript_MewtwoGenesectEncounter"
+      "var_value": "1",
+      "script": "StationRing_EventScript_MewtwoGenesectEncounter6"
     }
   ],
   "bg_events": []

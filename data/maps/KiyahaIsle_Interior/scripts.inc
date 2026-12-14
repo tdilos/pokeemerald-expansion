@@ -23,7 +23,7 @@ KiyahaIsle_Interior_EventScript_LittleGirl2::
 	end
 
 KiyahaIsle_Interior_Text_LittleGirl2:
-	.string "Sit still, sand castle!$"
+	.string "Do you like my sand castle?$"
 
 KiyahaIsle_Interior_EventScript_Youngster::
 	lock
@@ -41,7 +41,7 @@ KiyahaIsle_Interior_Text_AncestorsBuiltAShrine:
 	.string "The elders say that the GUARDIANS\n"
 	.string "have always protected these islands.\p"
 	.string "But no one's seen them since the\n"
-	.string "SEA DEMON attacked.$"
+	.string "BEAST FROM THE SEA attacked.$"
 
 KiyahaIsle_Interior_EventScript_OldMan::
 	lock
@@ -57,11 +57,11 @@ KiyahaIsle_Interior_Text_OldMan:
 	.string "For years, we have lived in harmony\n"
 	.string "with the ISLAND GUARDIANS.\p"
 	.string "But everything changed the day we were\n"
-	.string "attacked by a monster from the sea.\p"
-	.string "The SEA DEMON and the GUARDIANS fought\n"
-	.string "in a great battle for five long days.\p"
+	.string "attacked by a BEAST FROM THE SEA.\p"
+	.string "The GUARDIANS fought the BEAST in a\n"
+	.string "great battle for five long days.\p"
 	.string "The GUARDIANS managed to repel the\n"
-	.string "SEA DEMON and imprison it underwater.\p"
+	.string "BEAST and imprison it underwater.\p"
 	.string "But our victory came at great cost.\p"
 	.string "And no one knows what became of\n"
 	.string "the GUARDIANS.\p"
@@ -84,12 +84,18 @@ KiyahaIsle_Interior_EventScript_Woman::
 	end
 
 KiyahaIsle_Interior_Text_Woman:
-	.string "Legends tell of great heroes in the past\n"
-	.string "who fought alongside the GUARDIANS\p"
-	@.string "If only we had a hero to bring\n"
-	@.string "the GUARDIANS back...$"
-	.string "What I would give for a hero\n"
-	.string "right now...$"
+	@.string "Legends tell of great heroes in the past\n"
+	@.string "who fought alongside the GUARDIANS\p"
+	@@.string "If only we had a hero to bring\n"
+	@@.string "the GUARDIANS back...$"
+	@.string "What I would give for a hero\n"
+	@.string "right now...$"
+	.string "The GUARDIANS have been our protectors and\n"
+	.string "friends for as long as anyone can remember.\p"
+	.string "But no one has the seen the GUARDIANS\n"
+	.string "in so long.\p"
+	.string "The children don't want to hear about\n"
+	.string "them anymore.$"
 	
 
 

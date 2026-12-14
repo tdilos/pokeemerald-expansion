@@ -17,7 +17,7 @@
     {
       "graphics_id": "OBJ_EVENT_GFX_CHANSEY",
       "x": 2,
-      "y": 7,
+      "y": 8,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 0,
@@ -28,7 +28,8 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SCHOOL_KID_M",
+      "local_id": "LOCALID_ZYGARDE_SCIENTIST_1",
+      "graphics_id": "OBJ_EVENT_GFX_SCIENTIST_2",
       "x": 9,
       "y": 4,
       "elevation": 0,
@@ -37,7 +38,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "NULL",
+      "script": "StationCity_Building1_1F_EventScript_Scientist",
       "flag": "0"
     },
     {
@@ -51,6 +52,20 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "NULL",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_ZYGARDE_SCIENTIST_2",
+      "graphics_id": "OBJ_EVENT_GFX_SCIENTIST_2",
+      "x": 8,
+      "y": 7,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "StationCity_Building1_1F_EventScript_Scientist",
       "flag": "0"
     }
   ],

@@ -751,6 +751,10 @@
 
 #define FLAG_HIDDEN_ITEM_ROUTE_69_NUGGET                     (FLAG_HIDDEN_ITEMS_START + 0x97)
 
+#define FLAG_HIDDEN_ITEM_DEWFORD_MEADOW_BIG_MUSHROOM         (FLAG_HIDDEN_ITEMS_START + 0x98)
+#define FLAG_HIDDEN_ITEM_DEWFORD_MEADOW_HEART_SCALE          (FLAG_HIDDEN_ITEMS_START + 0x99)
+#define FLAG_HIDDEN_ITEM_DEWFORD_MEADOW_PP_UP                (FLAG_HIDDEN_ITEMS_START + 0x9A)
+
 //#define FLAG_UNUSED_0x264  0x264 // Unused Flag
 //#define FLAG_UNUSED_0x265  0x265 // Unused Flag
 //#define FLAG_UNUSED_0x266  0x266 // Unused Flag
@@ -791,10 +795,10 @@
 //#define FLAG_UNUSED_0x289  0x289 // Unused Flag
 //#define FLAG_UNUSED_0x28A  0x28A // Unused Flag
 //#define FLAG_UNUSED_0x28B  0x28B // Unused Flag
+//#define FLAG_UNUSED_0x28C  0x28C // Unused Flag
+//#define FLAG_UNUSED_0x28D  0x28D // Unused Flag
+//#define FLAG_UNUSED_0x28E  0x28E // Unused Flag
 
-#define FLAG_UNUSED_0x28C  0x28C // Unused Flag
-#define FLAG_UNUSED_0x28D  0x28D // Unused Flag
-#define FLAG_UNUSED_0x28E  0x28E // Unused Flag
 #define FLAG_UNUSED_0x28F  0x28F // Unused Flag
 #define FLAG_UNUSED_0x290  0x290 // Unused Flag
 #define FLAG_UNUSED_0x291  0x291 // Unused Flag
@@ -1782,9 +1786,9 @@
 //#define FLAG_INSURANCE	                                    0x5BA
 //#define FLAG_RESET_BJ	                                    0x5BB
 //#define FLAG_BLACKJACK	                                    0x5BC
-#define FLAG_UNUSED_0x5BA                                   0x5BA
-#define FLAG_UNUSED_0x5BB                                   0x5BB
-#define FLAG_UNUSED_0x5BC                                   0x5BC
+#define FLAG_SHOWN_ZACIAN                                   0x5BA // Used for Holy Relics sidequest
+#define FLAG_SHOWN_ZAMAZENTA                                0x5BB // Used for Holy Relics sidequest
+#define FLAG_HIDE_STATION_RING_MEWTWO_GENESECT              0x5BC
 #define FLAG_ONIX_HIGH_SCORE_ACHIEVED                       0x5BD
 //#define FLAG_BLACKJACK_HIGH_SCORE_ACHIEVED                  0x5BE
 #define FLAG_UNUSED_0x5BE                                   0x5BE
